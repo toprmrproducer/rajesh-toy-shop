@@ -1,0 +1,7 @@
+# Rajesh Toy Shop
+A preview toy storefront. The displayed INR prices and delivery charge are illustrative. Ordering and payments are not active.
+- / : Home and featured toys
+- /#/shop : Toy collection
+- /#/about : About the shop
+- /#/faq : Frequently asked questions
+- /ai/ : Verified facts and preview limitations
